@@ -1,0 +1,160 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.services {
+  background: #fff0d9;
+}
+
+.catalog__container {
+  color: #35191d;
+  padding-top: 60px;
+  padding-bottom: 80px;
+}
+
+.catalog__container > h1 {
+  color: #35191d;
+  font-size: 48px;
+  font-weight: 800;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.search {
+  width: 50%;
+  margin: 0 auto;
+  margin-bottom: 40px;
+}
+
+.search input {
+  width: 100%;
+  padding: 15px 20px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  outline: none;
+  box-sizing: border-box;
+  transition: 0.3s;
+}
+
+.search input:focus {
+  border-color: #e85d04;
+}
+
+.search input::placeholder {
+  color: #999;
+}
+
+.not-found {
+  text-align: center;
+  font-size: 20px;
+  margin: 40px 0;
+}
+.catalog_nav {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 50px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.catalog_link {
+  color: #75452f;
+  background: #f4d6c8;
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.catalog_link:hover {
+  background: #a83246;
+  color: #fff0d9;
+  transform: translateY(-3px);
+}
+
+.burger,
+.drink,
+.fri {
+  padding: 40px;
+  border-radius: 24px;
+  margin-bottom: 35px;
+}
+
+.burger {
+  background: #35191d;
+  color: #fff0d9;
+}
+
+.drink {
+  background: #f4d6c8;
+  color: #35191d;
+}
+
+.fri {
+  background: #fff0d9;
+  color: #35191d;
+  border: 2px solid #d99a70;
+}
+
+/* ===== SECTION TITLES ===== */
+
+.burger h2,
+.drink h2,
+.fri h2 {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 30px;
+}
+
+/* ===== PRODUCT LIST ===== */
+
+.list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+/* ===== PRODUCT CARDS ===== */
+
+.crd {
+  background: #f4d6c8;
+  border-radius: 18px;
+  padding: 15px;
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+.drink .crd,
+.fri .crd {
+  background: #fff0d9;
+}
+
+.crd:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(53, 25, 29, 0.15);
+}
+
+.crd img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 13px;
+}
+
+.crd h3 {
+  color: #35191d;
+  font-size: 20px;
+  margin: 15px 0 10px;
+}
+
+.crd span {
+  color: #a83246;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.burger .crd h3 {
+  color: #35191d;
+}

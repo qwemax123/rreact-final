@@ -157,12 +157,10 @@ function Services() {
         }
     ];
 
-    // Поиск товаров по названию
     const filteredProducts = products.filter(product =>
         product.name.toLowerCase().includes(search.toLowerCase())
     );
 
-    // Отображение товаров определённой категории
     const renderProducts = (category) => {
         const categoryProducts = filteredProducts.filter(
             product => product.category === category
@@ -184,7 +182,6 @@ function Services() {
             <section className="catalog__container container">
                 <h1>Меню</h1>
 
-                {/* Поиск */}
                 <div className="search">
                     <input
                         type="text"
@@ -194,7 +191,6 @@ function Services() {
                     />
                 </div>
 
-                {/* Навигация по категориям */}
                 <nav className="catalog_nav">
                     <a href="#burger" className="catalog_link">
                         Бургеры
@@ -209,7 +205,6 @@ function Services() {
                     </a>
                 </nav>
 
-                {/* Бургеры */}
                 <div id="burger" className="burger">
                     <h2>Бургеры</h2>
 
@@ -218,7 +213,6 @@ function Services() {
                     </div>
                 </div>
 
-                {/* Напитки */}
                 <div id="drink" className="drink">
                     <h2>Напитки</h2>
 
@@ -227,7 +221,6 @@ function Services() {
                     </div>
                 </div>
 
-                {/* Фри и Стрипсы */}
                 <div id="fri" className="fri">
                     <h2>Фри и Стрипсы</h2>
 
@@ -236,14 +229,12 @@ function Services() {
                     </div>
                 </div>
 
-                {/* Если ничего не найдено */}
                 {filteredProducts.length === 0 && (
                     <p className="not-found">
                         Ничего не найдено
                     </p>
                 )}
 
-                {/* Подробная информация о товаре */}
                 <ProductModal
                     product={selectedProduct}
                     onClose={() => setSelectedProduct(null)}

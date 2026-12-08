@@ -1,6 +1,6 @@
 .about {
-  background: #FFF0D9;
-  color: #35191D;
+  background: #fff0d9;
+  color: #35191d;
 }
 
 .about__container {
@@ -8,11 +8,10 @@
   padding-bottom: 90px;
 }
 
-
 .about__container > h1 {
   font-size: 55px;
   font-weight: 800;
-  color: #35191D;
+  color: #35191d;
   margin-bottom: 20px;
 }
 
@@ -20,7 +19,7 @@
   max-width: 750px;
   font-size: 23px;
   line-height: 1.7;
-  color: #75452F;
+  color: #75452f;
   margin-bottom: 60px;
 }
 
@@ -35,18 +34,19 @@
   border-radius: 25px;
   margin-bottom: 40px;
 
-  transition: transform 0.3s ease,
-              box-shadow 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 .menu {
-  background: #35191D;
-  color: #FFF0D9;
+  background: #35191d;
+  color: #fff0d9;
 }
 
 .inter {
-  background: #F4D6C8;
-  color: #35191D;
+  background: #f4d6c8;
+  color: #35191d;
 }
 
 .menu-text,
@@ -61,21 +61,21 @@
 }
 
 .menu .title {
-  color: #FFF0D9;
+  color: #fff0d9;
 }
 
 .inter .title {
-  color: #35191D;
+  color: #35191d;
 }
 
 .discription {
   font-size: 17px;
   line-height: 1.8;
-  color: #75452F;
+  color: #75452f;
 }
 
 .menu .discription {
-  color: #F4D6C8;
+  color: #f4d6c8;
 }
 
 .menu img,

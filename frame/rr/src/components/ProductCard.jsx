@@ -1,5 +1,3 @@
-
-
 function ProductCard({ product, onClick }) {
     return (
         <article

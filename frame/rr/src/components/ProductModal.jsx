@@ -13,7 +13,7 @@ function ProductModal({ product, onClose }) {
                     className="modal-close"
                     onClick={onClose}
                 >
-                    ×
+                    х
                 </button>
 
                 <img

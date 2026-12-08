@@ -98,8 +98,6 @@ html {
   border: 2px solid #d99a70;
 }
 
-/* ===== SECTION TITLES ===== */
-
 .burger h2,
 .drink h2,
 .fri h2 {
@@ -108,15 +106,11 @@ html {
   margin-bottom: 30px;
 }
 
-/* ===== PRODUCT LIST ===== */
-
 .list {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 22px;
 }
-
-/* ===== PRODUCT CARDS ===== */
 
 .crd {
   background: #f4d6c8;
